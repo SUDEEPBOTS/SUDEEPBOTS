@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="64" viewBox="0 0 216 64" role="img" aria-label="Velox API">
+  <rect width="216" height="64" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="24" cy="32" r="5" fill="#0969da"/>
+  <text x="40" y="28" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Velox API</text>
+  <text x="40" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#59636e">yukiapi.site</text>
+  <text x="198" y="37" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#0969da">↗</text>
+</svg>

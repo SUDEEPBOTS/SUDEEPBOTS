@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="SUDEEP MANDAL - Systems, Bots &amp; Edge Infrastructure">
+  <defs>
+    <radialGradient id="g1-light" cx="15%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-light" cx="90%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#8250df" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="50%" stop-color="#8250df"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#59636e" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <style>
+      .pulse-light { animation: pulse-light 2.2s ease-in-out infinite; }
+      @keyframes pulse-light { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+  <rect width="900" height="210" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <rect width="900" height="210" rx="16" fill="url(#grid-light)"/>
+  <rect width="900" height="210" rx="16" fill="url(#g1-light)"/>
+  <rect width="900" height="210" rx="16" fill="url(#g2-light)"/>
+  <rect x="0" y="0" width="900" height="3" rx="1.5" fill="url(#accent-light)"/>
+
+  <!-- Top status pill -->
+  <rect x="34" y="28" width="166" height="26" rx="13" fill="#f3f5f7" stroke="#d0d7de" stroke-width="1"/>
+  <circle class="pulse-light" cx="50" cy="41" r="4" fill="#1a7f37"/>
+  <text x="62" y="45" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#59636e">@SUDEEPBOTS · ONLINE</text>
+
+  <!-- Right corner meta -->
+  <text x="866" y="45" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#6e7781">INDIA · UPDATED 2026-12-25</text>
+
+  <!-- Main Heading -->
+  <text x="34" y="106" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#1f2328">SUDEEP MANDAL</text>
+  <text x="34" y="138" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#59636e">Rust Systems Engineer  ·  Telegram MTProto &amp; WebRTC  ·  Edge Media APIs</text>
+
+  <!-- Highlight badges -->
+  <g transform="translate(34, 158)">
+    <rect x="0" y="0" width="136" height="26" rx="8" fill="#f3f5f7" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="14" cy="13" r="3.5" fill="#bc4c00"/>
+    <text x="25" y="17" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">12,130 / yr</text>
+
+    <rect x="146" y="0" width="122" height="26" rx="8" fill="#f3f5f7" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="160" cy="13" r="3.5" fill="#0969da"/>
+    <text x="171" y="17" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">224 Repos</text>
+
+    <rect x="278" y="0" width="152" height="26" rx="8" fill="#f3f5f7" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="292" cy="13" r="3.5" fill="#1a7f37"/>
+    <text x="303" y="17" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">268d Best Streak</text>
+
+    <rect x="440" y="0" width="120" height="26" rx="8" fill="#f3f5f7" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="454" cy="13" r="3.5" fill="#8250df"/>
+    <text x="465" y="17" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">37 Followers</text>
+  </g>
+</svg>
